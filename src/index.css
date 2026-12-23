@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-bg text-ink font-sans antialiased;color-scheme:dark}
+@layer components{
+.card{@apply rounded-xl border border-line bg-panel}
+.field{@apply w-full rounded-lg border border-line bg-bg px-3 py-2 text-sm outline-none focus:border-indigo}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold transition hover:brightness-110 focus-visible:ring-2 focus-visible:ring-indigo disabled:opacity-50}
+}
